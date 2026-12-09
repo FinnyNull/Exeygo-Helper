@@ -12,10 +12,10 @@ script for the full v4.x notes.
 
 With [Tampermonkey](https://www.tampermonkey.net/) or Violentmonkey:
 
-raw install URL (once this repo is pushed):
+raw install URL:
 
 ```
-https://raw.githubusercontent.com/FinnyNull/exeygo-helper-fork/main/exeygo-helper-fork.user.js
+https://raw.githubusercontent.com/FinnyNull/Exeygo-Helper/main/exeygo-helper-fork.user.js
 ```
 
 Or paste `exeygo-helper-fork.user.js` into a new userscript.
